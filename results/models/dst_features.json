@@ -1,0 +1,62 @@
+{
+ "groups": [
+  "spread",
+  "total_line",
+  "def_interceptions",
+  "opp_implied_total",
+  "def_sacks",
+  "fumble_recovery_opp",
+  "def_tds",
+  "def_qb_hits"
+ ],
+ "features": [
+  "def_sacks_l3",
+  "def_qb_hits_l3",
+  "def_interceptions_l3",
+  "fumble_recovery_opp_l3",
+  "def_tds_l3",
+  "def_sacks_szn",
+  "def_qb_hits_szn",
+  "def_interceptions_szn",
+  "fumble_recovery_opp_szn",
+  "def_tds_szn",
+  "spread",
+  "total_line",
+  "opp_implied_total"
+ ],
+ "cols": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  12,
+  13,
+  14,
+  16,
+  17,
+  23,
+  24,
+  27
+ ],
+ "importance": {
+  "spread": 0.1251,
+  "total_line": 0.1015,
+  "def_interceptions": 0.0884,
+  "opp_implied_total": 0.0867,
+  "def_sacks": 0.0863,
+  "fumble_recovery_opp": 0.0852,
+  "def_tds": 0.0779,
+  "def_qb_hits": 0.0747,
+  "dk_points": 0.072,
+  "games_prior": 0.0694,
+  "pts_against": 0.0664,
+  "def_safeties": 0.0652,
+  "def_fg_blocks": 0.0651,
+  "def_fumbles_forced": 0.0631,
+  "def_punt_blocks": 0.0523,
+  "implied_total": 0.0424,
+  "home": 0.034,
+  "no_history": 0.013
+ }
+}

@@ -1,0 +1,71 @@
+position,model,split,MAE,RMSE,R2,rank_corr
+DST,Season-average baseline,test,4.657,6.03,-0.189,
+DST,Original MLP,test,4.105,5.326,0.072,0.288
+DST,Random forest,test,4.221,5.333,0.07,0.298
+DST,LightGBM,test,4.149,5.359,0.06,0.269
+DST,Hybrid MLP (GBM output as input),test,4.083,5.312,0.077,0.311
+DST,"MLP, L1 loss, 5 seeds",test,4.096,5.328,0.072,0.301
+DST,Final: MLP + LightGBM blend,test,4.104,5.322,0.073,
+DST,Season-average baseline,val,4.567,5.891,-0.205,
+DST,Original MLP,val,3.891,5.041,0.117,0.33
+DST,Random forest,val,3.992,5.049,0.115,0.351
+DST,LightGBM,val,3.908,5.052,0.114,0.329
+DST,Hybrid MLP (GBM output as input),val,3.909,5.07,0.107,0.334
+DST,"MLP, L1 loss, 5 seeds",val,3.901,5.065,0.109,0.342
+DST,Final: MLP + LightGBM blend,val,3.885,5.031,0.121,
+QB,Season-average baseline,test,7.269,9.487,0.052,
+QB,Original MLP,test,6.586,8.423,0.253,0.469
+QB,Random forest,test,6.541,8.247,0.283,0.498
+QB,LightGBM,test,6.45,8.227,0.287,0.485
+QB,Hybrid MLP (GBM output as input),test,6.519,8.343,0.267,0.485
+QB,"MLP, L1 loss, 5 seeds",test,6.484,8.352,0.265,0.49
+QB,Final: MLP + LightGBM blend,test,6.44,8.219,0.288,
+QB,Season-average baseline,val,6.81,8.942,0.164,
+QB,Original MLP,val,6.432,8.237,0.291,0.54
+QB,Random forest,val,6.28,7.93,0.343,0.563
+QB,LightGBM,val,6.21,7.975,0.335,0.556
+QB,Hybrid MLP (GBM output as input),val,6.385,8.168,0.303,0.542
+QB,"MLP, L1 loss, 5 seeds",val,6.327,8.178,0.301,0.54
+QB,Final: MLP + LightGBM blend,val,6.206,7.973,0.336,
+RB,Season-average baseline,test,4.704,7.033,0.343,
+RB,Original MLP,test,4.452,6.658,0.412,0.716
+RB,Random forest,test,4.681,6.539,0.432,0.724
+RB,LightGBM,test,4.363,6.669,0.41,0.726
+RB,Hybrid MLP (GBM output as input),test,4.438,6.681,0.407,0.712
+RB,"MLP, L1 loss, 5 seeds",test,4.397,6.709,0.402,0.715
+RB,Final: MLP + LightGBM blend,test,4.358,6.664,0.41,
+RB,Season-average baseline,val,4.813,6.731,0.369,
+RB,Original MLP,val,4.397,6.364,0.436,0.71
+RB,Random forest,val,4.648,6.299,0.448,0.711
+RB,LightGBM,val,4.321,6.404,0.429,0.718
+RB,Hybrid MLP (GBM output as input),val,4.384,6.401,0.429,0.708
+RB,"MLP, L1 loss, 5 seeds",val,4.364,6.435,0.423,0.712
+RB,Final: MLP + LightGBM blend,val,4.317,6.396,0.43,
+TE,Season-average baseline,test,3.748,5.502,0.235,
+TE,Original MLP,test,3.406,5.212,0.313,0.64
+TE,Random forest,test,3.541,5.116,0.338,0.634
+TE,LightGBM,test,3.377,5.263,0.3,0.637
+TE,Hybrid MLP (GBM output as input),test,3.395,5.212,0.313,0.639
+TE,"MLP, L1 loss, 5 seeds",test,3.385,5.258,0.301,0.639
+TE,Final: MLP + LightGBM blend,test,3.37,5.248,0.304,
+TE,Season-average baseline,val,3.804,5.439,0.224,
+TE,Original MLP,val,3.523,5.224,0.284,0.583
+TE,Random forest,val,3.677,5.108,0.315,0.591
+TE,LightGBM,val,3.503,5.257,0.275,0.591
+TE,Hybrid MLP (GBM output as input),val,3.517,5.212,0.288,0.58
+TE,"MLP, L1 loss, 5 seeds",val,3.502,5.279,0.269,0.578
+TE,Final: MLP + LightGBM blend,val,3.493,5.26,0.274,
+WR,Season-average baseline,test,4.724,6.769,0.23,
+WR,Original MLP,test,4.263,6.176,0.359,0.649
+WR,Random forest,test,4.515,6.2,0.354,0.651
+WR,LightGBM,test,4.165,6.243,0.345,0.653
+WR,Hybrid MLP (GBM output as input),test,4.22,6.181,0.358,0.651
+WR,"MLP, L1 loss, 5 seeds",test,4.174,6.238,0.346,0.651
+WR,Final: MLP + LightGBM blend,test,4.159,6.226,0.348,
+WR,Season-average baseline,val,4.967,7.309,0.225,
+WR,Original MLP,val,4.612,6.796,0.33,0.656
+WR,Random forest,val,4.783,6.689,0.351,0.66
+WR,LightGBM,val,4.529,6.866,0.316,0.661
+WR,Hybrid MLP (GBM output as input),val,4.565,6.779,0.333,0.659
+WR,"MLP, L1 loss, 5 seeds",val,4.527,6.83,0.323,0.66
+WR,Final: MLP + LightGBM blend,val,4.518,6.833,0.323,

@@ -1,0 +1,63 @@
+{
+ "groups": [
+  "offense_pct",
+  "xfp_total_fantasy_points_exp",
+  "dk_points",
+  "target_share",
+  "games_prior"
+ ],
+ "features": [
+  "dk_points_l3",
+  "offense_pct_l3",
+  "xfp_total_fantasy_points_exp_l3",
+  "target_share_l3",
+  "dk_points_szn",
+  "offense_pct_szn",
+  "xfp_total_fantasy_points_exp_szn",
+  "target_share_szn",
+  "games_prior"
+ ],
+ "cols": [
+  0,
+  1,
+  3,
+  11,
+  20,
+  21,
+  23,
+  31,
+  40
+ ],
+ "importance": {
+  "offense_pct": 0.1497,
+  "xfp_total_fantasy_points_exp": 0.1231,
+  "dk_points": 0.0717,
+  "target_share": 0.0321,
+  "games_prior": 0.0309,
+  "wopr": 0.0268,
+  "receiving_air_yards": 0.0228,
+  "targets": 0.0221,
+  "xfp_receptions_exp": 0.0216,
+  "receiving_tds": 0.0207,
+  "weather / roof": 0.0205,
+  "ngs_rece_percent_share_of_intended_air_yards": 0.0194,
+  "receiving_epa": 0.0145,
+  "receptions": 0.0143,
+  "ngs_rece_avg_separation": 0.0137,
+  "total_line": 0.0129,
+  "air_yards_share": 0.0127,
+  "receiving_yards_after_catch": 0.0123,
+  "spread": 0.0117,
+  "fumbles_lost_total": 0.0115,
+  "no_history": 0.0081,
+  "implied_total": 0.0068,
+  "xfp_rec_fantasy_points_exp": 0.0064,
+  "ngs_rece_avg_yac_above_expectation": 0.0061,
+  "receiving_yards": 0.0056,
+  "rest": 0.0055,
+  "practice status": 0.0045,
+  "home": 0.0034,
+  "ngs_rece_avg_cushion": 0.0025,
+  "injury status": 0.0019
+ }
+}

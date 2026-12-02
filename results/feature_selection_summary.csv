@@ -1,0 +1,6 @@
+position,features_all,features_kept,groups_kept,val_MAE_all,val_MAE_selected,change
+QB,69,69,33,6.4225,6.4225,0.0
+RB,70,70,34,4.4086,4.4086,0.0
+WR,63,30,15,4.6203,4.6251,0.0048
+TE,63,9,5,3.533,3.5019,-0.0311
+DST,29,13,8,3.9051,3.887,-0.0181

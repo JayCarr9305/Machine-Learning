@@ -1,0 +1,10 @@
+position,mode,base_MAE,base_R2,MAE,RMSE,R2,cfg
+QB,single,6.81,0.164,6.48,8.267,0.286,"{'layers': [64, 32], 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch': 128, 'loss': 'huber', 'epochs': 200, 'patience': 15}"
+RB,single,4.813,0.369,4.454,6.441,0.422,"{'layers': [128, 64], 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch': 128, 'loss': 'huber', 'epochs': 200, 'patience': 15}"
+WR,single,4.967,0.225,4.626,6.831,0.323,"{'layers': [128, 64], 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch': 128, 'loss': 'huber', 'epochs': 200, 'patience': 15}"
+TE,single,3.804,0.224,3.539,5.22,0.285,"{'layers': [128, 64], 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch': 128, 'loss': 'huber', 'epochs': 200, 'patience': 15}"
+DST,single,4.567,-0.205,3.975,5.159,0.075,"{'layers': [64, 32], 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0.0001, 'batch': 128, 'loss': 'huber', 'epochs': 200, 'patience': 15}"
+QB,search,6.81,0.164,6.418,8.22,0.294,"{'layers': [32], 'dropout': 0.3645722193980978, 'lr': 0.00031202202317293185, 'weight_decay': 2.4881651809134354e-05, 'batch': 128, 'loss': 'huber', 'epochs': 200, 'patience': 15}"
+RB,search,4.813,0.369,4.407,6.382,0.433,"{'layers': [32], 'dropout': 0.13394879806356866, 'lr': 0.0017144828735347073, 'weight_decay': 0.0002964421661991141, 'batch': 256, 'loss': 'huber', 'epochs': 200, 'patience': 15}"
+TE,search,3.804,0.224,3.528,5.231,0.282,"{'layers': [256, 128, 64], 'dropout': 0.4226763108474717, 'lr': 0.00262281250850184, 'weight_decay': 3.7953405935308534e-05, 'batch': 256, 'loss': 'huber', 'epochs': 200, 'patience': 15}"
+DST,search,4.567,-0.205,3.922,5.065,0.109,"{'layers': [256, 128], 'dropout': 0.28073292823982615, 'lr': 0.0018323400851913277, 'weight_decay': 2.3977508996584174e-05, 'batch': 256, 'loss': 'huber', 'epochs': 200, 'patience': 15}"

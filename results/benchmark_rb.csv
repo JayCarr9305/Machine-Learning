@@ -1,0 +1,19 @@
+position,model,split,MAE,RMSE,R2,rank_corr,note
+RB,MLP current (1 seed),val,4.4025,6.3711,0.4348,0.7085,
+RB,MLP current (1 seed),test,4.4583,6.6644,0.4104,0.7139,
+RB,MLP current (5-seed avg),val,4.3968,6.3642,0.4361,0.7097,
+RB,MLP current (5-seed avg),test,4.4524,6.658,0.4115,0.716,
+RB,MLP re-tuned (5-seed avg),val,4.3983,6.4074,0.4284,0.7079,
+RB,MLP re-tuned (5-seed avg),test,4.4301,6.6719,0.4091,0.7124,
+RB,Random forest,val,4.6479,6.2993,0.4475,0.7114,
+RB,Random forest,test,4.6811,6.5388,0.4324,0.7238,
+RB,LightGBM,val,4.3209,6.4036,0.4291,0.7175,
+RB,LightGBM,test,4.3634,6.6687,0.4096,0.7258,
+RB,Blend MLP + RF,val,4.3983,6.4074,0.4284,0.7079,"MLP 1.0, Random forest 0.0"
+RB,Blend MLP + RF,test,4.4301,6.6719,0.4091,0.7124,"MLP 1.0, Random forest 0.0"
+RB,Blend MLP + GBM,val,4.3209,6.4036,0.4291,0.7175,"MLP 0.0, LightGBM 1.0"
+RB,Blend MLP + GBM,test,4.3634,6.6687,0.4096,0.7258,"MLP 0.0, LightGBM 1.0"
+RB,Blend MLP + RF + GBM,val,4.3209,6.4036,0.4291,0.7175,"MLP 0.0, Random forest 0.0, LightGBM 1.0"
+RB,Blend MLP + RF + GBM,test,4.3634,6.6687,0.4096,0.7258,"MLP 0.0, Random forest 0.0, LightGBM 1.0"
+RB,Hybrid MLP (GBM output as input),val,4.3843,6.4012,0.4295,0.7081,
+RB,Hybrid MLP (GBM output as input),test,4.4378,6.6809,0.4075,0.7119,

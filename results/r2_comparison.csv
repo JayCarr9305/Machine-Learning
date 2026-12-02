@@ -1,0 +1,21 @@
+position,split,model,features,R2,r2_corr,MAE
+QB,val,all features,69,0.294,0.305,6.418
+QB,val,selected,69,0.294,0.305,6.418
+QB,test,all features,69,0.253,0.263,6.588
+QB,test,selected,69,0.253,0.263,6.588
+RB,val,all features,70,0.433,0.447,4.407
+RB,val,selected,70,0.433,0.447,4.407
+RB,test,all features,70,0.41,0.421,4.471
+RB,test,selected,70,0.41,0.421,4.471
+WR,val,all features,63,0.323,0.346,4.626
+WR,val,selected,30,0.321,0.347,4.623
+WR,test,all features,63,0.356,0.363,4.26
+WR,test,selected,30,0.341,0.352,4.276
+TE,val,all features,63,0.282,0.309,3.528
+TE,val,selected,9,0.28,0.323,3.504
+TE,test,all features,63,0.311,0.339,3.414
+TE,test,selected,9,0.292,0.334,3.424
+DST,val,all features,29,0.109,0.11,3.922
+DST,val,selected,13,0.107,0.127,3.887
+DST,test,all features,29,0.07,0.076,4.139
+DST,test,selected,13,0.065,0.077,4.104

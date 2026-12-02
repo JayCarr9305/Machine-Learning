@@ -1,0 +1,11 @@
+position,split,model,MAE,RMSE,R2
+QB,val,mlp 0.1 + gbm 0.9,6.206,7.973,0.336
+QB,test,mlp 0.1 + gbm 0.9,6.44,8.219,0.288
+RB,val,mlp 0.3 + gbm 0.7,4.317,6.396,0.43
+RB,test,mlp 0.3 + gbm 0.7,4.358,6.664,0.41
+WR,val,mlp 0.5 + gbm 0.5,4.518,6.833,0.323
+WR,test,mlp 0.5 + gbm 0.5,4.159,6.226,0.348
+TE,val,mlp 0.6 + gbm 0.4,3.493,5.26,0.274
+TE,test,mlp 0.6 + gbm 0.4,3.37,5.248,0.304
+DST,val,mlp 0.7 + gbm 0.3,3.885,5.031,0.121
+DST,test,mlp 0.7 + gbm 0.3,4.104,5.322,0.073
