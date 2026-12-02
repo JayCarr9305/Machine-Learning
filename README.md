@@ -162,3 +162,5 @@ The model's lineups beat the baseline's in **22 of 35 weeks**, by about +1.5 poi
 ## Reference
 
 Papageorgiou, G., Sarlis, V., & Tjortjis, C. (2024). An innovative method for accurate NBA player performance forecasting and line-up optimization in daily fantasy sports. *International Journal of Data Science and Analytics*. https://doi.org/10.1007/s41060-024-00523-y
+
+I used claude to assist in structuring the GITHUB repository and structure results into clear tables and figures
