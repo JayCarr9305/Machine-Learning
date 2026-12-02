@@ -167,3 +167,6 @@ The model's lineups beat the baseline's in **22 of 35 weeks**, by about +1.5 poi
 4. Haugh, M. B., & Singal, R. (2021). How to play fantasy sports strategically (and win). *Management Science, 67*(1), 72–92. https://doi.org/10.1287/mnsc.2019.3528. A DFS strategy framework that models opponents and the contest payout structure; relevant to the gap between good projections and winning lineups.
 5. Grinsztajn, L., Oyallon, E., & Varoquaux, G. (2022). Why do tree-based models still outperform deep learning on typical tabular data? *Advances in Neural Information Processing Systems 35 (Datasets and Benchmarks Track)*. https://arxiv.org/abs/2207.08815. Explains why gradient-boosted trees match or beat neural networks on tabular data, which motivated blending the MLP with LightGBM.
 6. Ke, G., Meng, Q., Finley, T., Wang, T., Chen, W., Ma, W., Ye, Q., & Liu, T.-Y. (2017). LightGBM: A highly efficient gradient boosting decision tree. *Advances in Neural Information Processing Systems 30*. https://proceedings.neurips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html. The gradient-boosting library used in the final models.
+
+
+NOTE: Claude assisted in creation of code and formatting key results into interpretable tables and figures. All key ideas, findings, and direction was my own, Claude was used for organization and coding purposes.
